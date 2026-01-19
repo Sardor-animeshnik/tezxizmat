@@ -1,0 +1,59 @@
+# Task: Build TEZXIZMAT Service Platform
+
+## Plan
+- [x] Pre-analysis (API match, aesthetic template, login requirements)
+- [x] Read key configuration files
+- [x] Initialize Supabase and create database schema
+- [x] Configure theme and styling
+- [x] Create types and services
+- [x] Update AuthContext and RouteGuard
+- [x] Create reusable components
+- [x] Create pages
+- [x] Set up routing
+- [x] Run lint validation
+- [x] Add multilingual support (Uzbek, Russian, English)
+- [x] Fix mobile menu to show only on phone format
+- [x] Add images to master cards
+- [x] Add VIP service type
+- [x] Update contact information
+- [x] Add 10 more masters (8 VIP, 2 regular)
+- [x] Add price field to all masters
+- [x] Add VIP card glow effect
+- [x] Add About Us page
+- [x] Add review system with Telegram integration
+- [x] Remove donation feature
+- [x] Add master ratings display (from reviews)
+- [x] Convert navbar to menu bar style
+- [x] Create separate Ratings page
+
+## Notes
+- Using dark blue (#0b1c2d) and yellow (#ffc400) as primary theme colors
+- Work Sans font from Google Fonts
+- Telegram bot integration for order notifications AND reviews
+- Username + password authentication (no email verification)
+- Admin panel for first registered user
+- localStorage for last selected job type
+- All lint checks passed successfully
+- First registered user will automatically become admin
+- Sample master data inserted into database
+- Full multilingual support with language switcher in navbar
+- Mobile menu only shows on screens smaller than md breakpoint (768px)
+- Master cards now display professional images
+- VIP service added to job types
+- Contact info updated: Phone: +998 33 031 0054, Email: sardoreshmurotov68@gmail.com, Location: Navoiy
+- Total 22 masters in database (10 VIP, 12 regular)
+- All masters have prices in USD
+- VIP cards have glowing animation effect
+- Price display: "O'rtacha narx: dan $XX"
+- About Us page created with mission, vision, values, and team info
+- Review system: Users can rate masters (1-5 stars) and leave comments
+- Reviews are saved to database and sent to Telegram bot
+- **Donation feature removed** - no more donation buttons or links
+- Master ratings now display average rating from reviews (not static)
+- Rating display shows: stars, average rating (e.g., 4.5), and total reviews count
+- Navbar converted to dropdown menu bar style with "Menyu" button
+- About page added to PUBLIC_ROUTES for guest access
+- **Admin panel yangilandi**: useLanguage hook import qilindi; Barcha hardcoded matnlar t() funksiyasi bilan almashtirildi; Sarlavha, jadval ustunlari, tugmalar, formalar - hammasi tarjima qilinadi; Toast xabarlari endi tanlangan tilda ko'rsatiladi; Holat qiymatlari (pending, in_progress, completed, cancelled) tarjima qilinadi; Modal oyna sarlavhalari va tavsiflar tarjima qilinadi
+- **Tarjimalar to'ldirildi**: Uzbek, Rus va Ingliz tillarida admin panel uchun barcha kerakli kalitlar mavjud; admin.title, admin.subtitle, admin.orders, admin.masters va boshqalar; Jadval ustunlari: admin.customer, admin.phone, admin.service, admin.master, admin.status; Holat qiymatlari: admin.pending, admin.inProgress, admin.completed, admin.cancelled; Form maydonlari: admin.name, admin.jobType, admin.ratingLabel, admin.experienceLabel; Toast xabarlari: admin.masterDeleted, admin.masterUpdated, admin.masterCreated; Xato xabarlari: admin.deleteFailed, admin.updateFailed, admin.createFailed, admin.errorOccurred
+- **Til almashtirish ishlaydi**: Navbar da til tugmasini bosish orqali butun sayt tili o'zgaradi; Admin panel ham avtomatik ravishda tanlangan tilga o'tadi; Barcha matnlar (sarlavhalar, jadvallar, tugmalar, formalar) yangi tilda ko'rsatiladi; Toast xabarlari ham tanlangan tilda chiqadi
+- **TODO.md yangilandi**: Admin panel tarjima xususiyati qo'shildi deb belgilandi
